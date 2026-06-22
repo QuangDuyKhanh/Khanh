@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Official website of The Band. Explore our members, get in touch for gigs, and see our location.">
+    <title>The Band</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header & Navigation Bar -->
+    <header class="main-header" id="main-header">
+        <div class="header-container">
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active" id="link-home">Home</a>
+                <a href="#about" class="nav-link" id="link-about">About</a>
+                <a href="#members" class="nav-link" id="link-members">Members</a>
+                <a href="#contact" class="nav-link" id="link-contact">Contact</a>
+            </nav>
+            
+            <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-image-wrapper">
+                <img src="assets/image.png" alt="The Band Banner" class="hero-img" id="hero-img">
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="container container-narrow text-center">
+                <h1 class="section-title">The Band</h1>
+                <p class="about-text">
+                    This is our band website. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+                </p>
+            </div>
+        </section>
+
+        <!-- Members Section -->
+        <section id="members" class="members-section">
+            <div class="container text-center">
+                <h2 class="section-title">Band Members</h2>
+                
+                <div class="members-grid">
+                    <!-- Member 1 -->
+                    <div class="member-card">
+                        <img src="assets/image_copy.png" alt="John" class="member-img">
+                        <h3 class="member-name">John</h3>
+                    </div>
+
+                    <!-- Member 2 -->
+                    <div class="member-card">
+                        <img src="assets/image_copy.png" alt="Paul" class="member-img">
+                        <h3 class="member-name">Paul</h3>
+                    </div>
+
+                    <!-- Member 3 -->
+                    <div class="member-card">
+                        <img src="assets/image_copy.png" alt="Lisa" class="member-img">
+                        <h3 class="member-name">Lisa</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <div class="text-center contact-header">
+                    <h2 class="section-title">CONTACT</h2>
+                    <div class="contact-details">
+                        <p>Chicago, US</p>
+                        <p>Phone: +00 151515</p>
+                        <p>Email: mail@mail.com</p>
+                        <p class="contact-tagline">Fan? Drop a note!</p>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper">
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="contact-name" name="name" required class="form-input" placeholder="Name">
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" id="contact-email" name="email" required class="form-input" placeholder="Email">
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea id="contact-message" name="message" required class="form-input form-textarea" placeholder="Message"></textarea>
+                        </div>
+                        
+                        <div class="btn-container">
+                            <button type="submit" class="btn-submit" id="form-submit-btn">SEND</button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Simulated CSS/SVG Map (No Image File Needed) -->
+                <div class="simulated-map-container" id="simulated-map">
+                    <!-- Map Controls -->
+                    <div class="map-ui-controls">
+                        <button class="map-control-btn" aria-label="Zoom In">+</button>
+                        <button class="map-control-btn" aria-label="Zoom Out">−</button>
+                    </div>
+                    <div class="map-ui-badge">Chicago, IL</div>
+
+                    <!-- SVG-based Mock Map Grid Layout -->
+                    <svg class="map-svg-grid" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="100%" height="100%">
+                        <!-- Background Land -->
+                        <rect width="800" height="400" fill="#e5e9f0" />
+                        
+                        <!-- River/Water Body -->
+                        <path d="M 0,250 Q 200,240 400,280 T 800,270 L 800,400 L 0,400 Z" fill="#88c0d0" opacity="0.6" />
+                        
+                        <!-- Park Area -->
+                        <rect x="50" y="50" width="150" height="100" rx="8" fill="#a3be8c" opacity="0.7" />
+                        <rect x="500" y="80" width="220" height="120" rx="8" fill="#a3be8c" opacity="0.7" />
+                        
+                        <!-- Street Roads Grid -->
+                        <!-- Vertical Streets -->
+                        <line x1="120" y1="0" x2="120" y2="400" stroke="#ffffff" stroke-width="14" />
+                        <line x1="280" y1="0" x2="280" y2="400" stroke="#ffffff" stroke-width="14" />
+                        <line x1="450" y1="0" x2="450" y2="400" stroke="#ffffff" stroke-width="14" />
+                        <line x1="620" y1="0" x2="620" y2="400" stroke="#ffffff" stroke-width="14" />
+                        
+                        <!-- Horizontal Streets -->
+                        <line x1="0" y1="100" x2="800" y2="100" stroke="#ffffff" stroke-width="14" />
+                        <line x1="0" y1="220" x2="800" y2="220" stroke="#ffffff" stroke-width="14" />
+                        <line x1="0" y1="320" x2="800" y2="320" stroke="#ffffff" stroke-width="14" />
+                        
+                        <!-- Buildings Layout (Grey Blocks) -->
+                        <rect x="150" y="20" width="60" height="50" rx="4" fill="#d8dee9" />
+                        <rect x="230" y="30" width="30" height="40" rx="4" fill="#d8dee9" />
+                        
+                        <rect x="310" y="20" width="110" height="60" rx="4" fill="#d8dee9" />
+                        
+                        <rect x="10" y="130" width="80" height="70" rx="4" fill="#d8dee9" />
+                        <rect x="150" y="130" width="110" height="70" rx="4" fill="#d8dee9" />
+                        
+                        <rect x="310" y="130" width="110" height="70" rx="4" fill="#d8dee9" />
+                        
+                        <!-- Band Studio Location Pin (Chicago US) -->
+                        <g class="map-pin-group" transform="translate(450, 220)">
+                            <!-- Pulsing Radar ring -->
+                            <circle cx="0" cy="0" r="15" fill="#bf616a" opacity="0.4">
+                                <animate attributeName="r" values="8;24;8" dur="2s" repeatCount="indefinite" />
+                                <animate attributeName="opacity" values="0.6;0;0.6" dur="2s" repeatCount="indefinite" />
+                            </circle>
+                            <!-- Inner pin point -->
+                            <circle cx="0" cy="0" r="5" fill="#bf616a" />
+                            <path d="M 0,0 C -6,-6 -10,-14 -10,-20 A 10,10 0 0,1 10,-20 C 10,-14 6,-6 0,0 Z" fill="#bf616a" />
+                            <circle cx="0" cy="-20" r="4" fill="#ffffff" />
+                        </g>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <p class="copyright">&copy; 2026 The Band. All rights reserved.</p>
+    </footer>
+
+    <!-- Success Toast Notification -->
+    <div class="toast" id="success-toast">
+        <div class="toast-content">
+            <span class="toast-check">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            </span>
+            <div class="toast-message">
+                <h4>Message Sent!</h4>
+                <p>We'll get back to you soon.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script -->
+    <script src="js/app.js"></script>
+</body>
+</html>
